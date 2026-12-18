@@ -1,0 +1,76 @@
+/* General styles */
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 14px;
+    -fx-background-color: white;
+}
+
+/* Button styles */
+.button {
+    -fx-background-color: #2b5797;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15;
+    -fx-background-radius: 5;
+}
+
+.button:hover {
+    -fx-background-color: #1e3a6c;
+}
+
+/* Text field styles */
+.text-field, .password-field {
+    -fx-background-radius: 5;
+    -fx-padding: 8;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5;
+}
+
+/* List view styles */
+.list-view {
+    -fx-background-radius: 5;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5;
+}
+
+.list-cell:selected {
+    -fx-background-color: #2b5797;
+    -fx-text-fill: white;
+}
+
+/* Scroll pane styles */
+.scroll-pane {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5;
+}
+
+/* Tab styles */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #f0f0f0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #e0e0e0;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: white;
+}
+
+/* Chat bubble styles */
+.chat-bubble {
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+}
+
+/* Spinner styles */
+.spinner {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5;
+}
+
+.spinner .increment-arrow-button, .spinner .decrement-arrow-button {
+    -fx-background-color: #f0f0f0;
+}

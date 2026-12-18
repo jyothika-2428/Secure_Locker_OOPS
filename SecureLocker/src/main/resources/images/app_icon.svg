@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Background -->
+  <rect x="12" y="12" width="104" height="104" rx="20" ry="20" fill="#2b5797" />
+  
+  <!-- Lock body -->
+  <rect x="34" y="56" width="60" height="44" rx="6" ry="6" fill="#ffffff" />
+  
+  <!-- Lock shackle -->
+  <path d="M46,56 V36 C46,26 82,26 82,36 V56" stroke="#ffffff" stroke-width="12" fill="none" stroke-linecap="round" />
+  
+  <!-- Keyhole -->
+  <circle cx="64" cy="78" r="10" fill="#2b5797" />
+  <rect x="62" y="78" width="4" height="10" fill="#2b5797" />
+  
+  <!-- Chat bubble -->
+  <circle cx="94" cy="34" r="20" fill="#ff6700" />
+  <path d="M94,26 L94,36 M94,42 L94,42" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,103 @@
+Offline JavaFX/Swing Secure Locker with Chat Command Interface & Intruder Detection
+Objective:
+Build a fully offline Java application using JavaFX or Swing that allows users to create multiple secure lockers, accessible via a chat-style command interface, with features like auto-lock, intruder detection via webcam, and in-app display of intruder images.
+
+🧩 Core Features
+👥 1. Multi-Account Support
+Users can register and login locally
+
+Each user can create:
+
+Multiple personal lockers
+
+Each locker is password-protected and only accessible by its owner
+
+💬 2. Chat-Based Command Interface
+Main interface looks like a messenger/chat app
+
+Users type commands like:
+
+/upload → Upload files to current locker
+
+/export → Export/download from locker
+
+/log → Show access history
+
+/settings → Open user settings
+
+/intruders → Show captured intruder images
+
+/lock → Manually lock locker
+
+/help → List all commands
+
+System replies like a bot:
+
+"✅ File 'photo.png' added to Locker1"
+"🔐 Locker locked due to inactivity"
+
+🔒 3. Auto Lock on Inactivity
+If idle for 5 minutes, the locker locks automatically
+
+User must re-enter password to unlock
+
+Optional toggle in settings
+
+🕵️‍♂️ 4. Intruder Detection with Webcam
+On wrong password attempts:
+
+Webcam (via OpenCV or similar) captures image
+
+Image stored locally with timestamp
+
+Chat message appears:
+
+"⚠️ Intrusion detected. Image captured at 4:32 PM"
+
+🖼️ 5. Intruder Gallery
+Accessible via command /intruders or settings panel
+
+View all captured intruder images inside app
+
+Shows timestamp and reason (e.g., failed login)
+
+🧾 6. Access Logs & Summary
+Each locker records:
+
+Time accessed
+
+Files uploaded/exported
+
+Manual locks or auto-locks
+
+Chat summary:
+
+"📌 Summary: Locker accessed at 10:12 AM. No further activity today."
+
+⚙️ 7. User Settings Panel
+Change locker passwords
+
+View access history
+
+Enable/disable webcam
+
+Clear intruder log/images
+
+🛠️ Tech Stack
+✅ Frontend/UI:
+JavaFX (recommended for modern UI) or Swing
+
+Chat window with custom message bubbles
+
+Sidebar for locker navigation
+
+Panels for settings, image viewer, file list
+
+✅ Backend Logic:
+File I/O for local locker storage
+
+Object serialization or SQLite for storing user & log data
+
+Timer for inactivity-based auto-lock
+
+OpenCV (JavaCV) for webcam integration
